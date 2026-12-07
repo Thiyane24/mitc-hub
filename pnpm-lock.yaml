@@ -18,6 +18,8 @@ importers:
         specifier: 5.7.3
         version: 5.7.3
 
+  apps/api: {}
+
   apps/http-server:
     dependencies:
       '@types/express':

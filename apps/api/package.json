@@ -1,0 +1,13 @@
+{
+  "name": "api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/run-python.mjs -m uvicorn app.main:app --app-dir . --host 0.0.0.0 --port 8000",
+    "build": "node scripts/run-python.mjs -m compileall -q app",
+    "lint": "node scripts/run-python.mjs -m compileall -q app",
+    "check-types": "node scripts/run-python.mjs -m compileall -q app",
+    "test": "node scripts/run-python.mjs -m pytest tests -q",
+    "apply-schema": "node scripts/run-python.mjs scripts/apply_schema.py"
+  }
+}
